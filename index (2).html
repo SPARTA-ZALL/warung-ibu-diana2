@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasir Warung Ibu Diana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>☕ WARUNG IBU DIANA</h1>
+  <p>Kopi hangat, hati senang</p>
+</header>
+
+<main>
+  <section>
+    <div class="baris" id="kategori"></div>
+    <div class="menu" id="menu"></div>
+  </section>
+
+  <aside>
+    <div class="kartu">
+      <h2>Pesanan</h2>
+      <div id="keranjang"></div>
+      <div class="total"><span>Total</span><span id="total">Rp0</span></div>
+
+      <div class="baris">
+        <button id="btnTunai" class="aktif">💵 Tunai</button>
+        <button id="btnQris">📱 QRIS</button>
+      </div>
+
+      <div id="panelTunai">
+        <input type="number" id="uang" min="0" placeholder="Uang diterima (Rp)">
+        <div class="baris" id="uangCepat"></div>
+        <p id="kembalian" style="margin-top:10px;font-weight:700"></p>
+      </div>
+
+      <div id="panelQris" class="sembunyi">
+        <img id="gambarQris" alt="QRIS Warung Ibu Diana" class="sembunyi">
+        <p style="margin:10px 0">Upload gambar QRIS resmi milik warung (cukup sekali):</p>
+        <input type="file" id="fileQris" accept="image/*">
+        <label style="display:block;margin-top:12px">
+          <input type="checkbox" id="sudahMasuk"> Dana sudah masuk (cek di aplikasi merchant)
+        </label>
+      </div>
+
+      <button id="bayar">Selesaikan Pembayaran</button>
+      <button id="kosongkan" style="width:100%;margin-top:8px">Kosongkan</button>
+    </div>
+
+    <div class="kartu">
+      <h3>Penjualan Hari Ini</h3>
+      <p id="rekap" style="margin-top:8px"></p>
+    </div>
+  </aside>
+</main>
+
+
+<dialog id="struk">
+  <div id="isiStruk"></div>
+  <div class="baris" style="margin-top:16px;justify-content:center">
+    <button onclick="window.print()">🖨️ Cetak</button>
+    <button id="selesai">Transaksi Baru</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
